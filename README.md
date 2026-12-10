@@ -48,8 +48,8 @@ Ogni utente gestisce i propri task in tre colonne (da fare, in corso, completati
 ## Come avviare il progetto
 
 ```bash
-git clone <URL-DEL-REPOSITORY>
-cd kanban
+git clone https://github.com/Tostaucheballa/kanban-app.git
+cd kanban-app
 npm install
 npm start
 ```
