@@ -1,0 +1,421 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@kanban.it",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Maria",
+      "email": "maria@kanban.it",
+      "password": "user123",
+      "role": "user"
+    },
+    {
+      "id": 3,
+      "name": "Luca",
+      "email": "luca@kanban.it",
+      "password": "user123",
+      "role": "user"
+    },
+    {
+      "id": 4,
+      "name": "Giulia",
+      "email": "giulia@kanban.it",
+      "password": "user123",
+      "role": "user"
+    },
+    {
+      "id": 5,
+      "name": "Paolo",
+      "email": "paolo@kanban.it",
+      "password": "user123",
+      "role": "user"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "userId": 2,
+      "title": "Preparare slide riunione",
+      "description": "Slide per la riunione di fine anno",
+      "status": "todo",
+      "priority": "high",
+      "dueDate": "2026-12-20",
+      "createdAt": "2026-11-28"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "title": "Rispondere email cliente",
+      "description": "Risposta alla richiesta di preventivo",
+      "status": "todo",
+      "priority": "medium",
+      "dueDate": "2026-12-12",
+      "createdAt": "2026-11-30"
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "title": "Prenotare sala riunioni",
+      "description": "Sala grande per il 18 dicembre",
+      "status": "todo",
+      "priority": "low",
+      "dueDate": "2026-12-15",
+      "createdAt": "2026-12-01"
+    },
+    {
+      "id": 4,
+      "userId": 2,
+      "title": "Aggiornare budget Q1",
+      "description": "Revisione delle voci di spesa del primo trimestre",
+      "status": "todo",
+      "priority": "high",
+      "dueDate": "2026-12-18",
+      "createdAt": "2026-12-02"
+    },
+    {
+      "id": 5,
+      "userId": 2,
+      "title": "Organizzare cena di team",
+      "description": "Scegliere il ristorante e raccogliere le adesioni",
+      "status": "todo",
+      "priority": "low",
+      "dueDate": "2026-12-22",
+      "createdAt": "2026-12-03"
+    },
+    {
+      "id": 6,
+      "userId": 2,
+      "title": "Scrivere relazione mensile",
+      "description": "Relazione sulle attività di novembre",
+      "status": "doing",
+      "priority": "high",
+      "dueDate": "2026-12-10",
+      "createdAt": "2026-11-25"
+    },
+    {
+      "id": 7,
+      "userId": 2,
+      "title": "Revisione contratto fornitore",
+      "description": "Controllare le clausole di rinnovo",
+      "status": "doing",
+      "priority": "medium",
+      "dueDate": "2026-12-14",
+      "createdAt": "2026-11-26"
+    },
+    {
+      "id": 8,
+      "userId": 2,
+      "title": "Preparare demo prodotto",
+      "description": "Demo per il cliente di giovedì",
+      "status": "doing",
+      "priority": "high",
+      "dueDate": "2026-12-11",
+      "createdAt": "2026-11-27"
+    },
+    {
+      "id": 9,
+      "userId": 2,
+      "title": "Studiare per esame React",
+      "description": "Ripassare hook, Redux e router",
+      "status": "doing",
+      "priority": "medium",
+      "dueDate": "2026-12-19",
+      "createdAt": "2026-11-29"
+    },
+    {
+      "id": 10,
+      "userId": 2,
+      "title": "Inviare fatture",
+      "description": "Fatture di novembre ai clienti",
+      "status": "done",
+      "priority": "medium",
+      "dueDate": "2026-12-05",
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": 11,
+      "userId": 2,
+      "title": "Aggiornare CV",
+      "description": "Aggiungere gli ultimi progetti",
+      "status": "done",
+      "priority": "low",
+      "dueDate": "2026-12-03",
+      "createdAt": "2026-11-18"
+    },
+    {
+      "id": 12,
+      "userId": 2,
+      "title": "Chiamare il commercialista",
+      "description": "Dubbi sulla dichiarazione",
+      "status": "done",
+      "priority": "medium",
+      "dueDate": "2026-12-02",
+      "createdAt": "2026-11-17"
+    },
+    {
+      "id": 13,
+      "userId": 2,
+      "title": "Ordinare materiale ufficio",
+      "description": "Carta, penne e toner",
+      "status": "done",
+      "priority": "low",
+      "dueDate": "2026-12-01",
+      "createdAt": "2026-11-16"
+    },
+    {
+      "id": 14,
+      "userId": 3,
+      "title": "Configurare server di test",
+      "description": "Ambiente di staging per la nuova versione",
+      "status": "todo",
+      "priority": "high",
+      "dueDate": "2026-12-16",
+      "createdAt": "2026-12-01"
+    },
+    {
+      "id": 15,
+      "userId": 3,
+      "title": "Scrivere documentazione API",
+      "description": "Descrivere gli endpoint principali",
+      "status": "todo",
+      "priority": "medium",
+      "dueDate": "2026-12-21",
+      "createdAt": "2026-12-02"
+    },
+    {
+      "id": 16,
+      "userId": 3,
+      "title": "Pulire il backlog",
+      "description": "Chiudere i ticket obsoleti",
+      "status": "todo",
+      "priority": "low",
+      "dueDate": "2026-12-23",
+      "createdAt": "2026-12-03"
+    },
+    {
+      "id": 17,
+      "userId": 3,
+      "title": "Correggere bug login",
+      "description": "Errore dopo il refresh della pagina",
+      "status": "doing",
+      "priority": "high",
+      "dueDate": "2026-12-09",
+      "createdAt": "2026-12-04"
+    },
+    {
+      "id": 18,
+      "userId": 3,
+      "title": "Refactoring modulo utenti",
+      "description": "Separare logica e interfaccia",
+      "status": "doing",
+      "priority": "medium",
+      "dueDate": "2026-12-17",
+      "createdAt": "2026-11-30"
+    },
+    {
+      "id": 19,
+      "userId": 3,
+      "title": "Code review PR 42",
+      "description": "Revisione della pull request sul carrello",
+      "status": "doing",
+      "priority": "high",
+      "dueDate": "2026-12-10",
+      "createdAt": "2026-12-05"
+    },
+    {
+      "id": 20,
+      "userId": 3,
+      "title": "Aggiornare dipendenze",
+      "description": "Aggiornare le librerie con vulnerabilità note",
+      "status": "doing",
+      "priority": "medium",
+      "dueDate": "2026-12-13",
+      "createdAt": "2026-12-04"
+    },
+    {
+      "id": 21,
+      "userId": 3,
+      "title": "Deploy versione 1.2",
+      "description": "Rilascio in produzione",
+      "status": "done",
+      "priority": "high",
+      "dueDate": "2026-12-04",
+      "createdAt": "2026-11-22"
+    },
+    {
+      "id": 22,
+      "userId": 3,
+      "title": "Riunione con il cliente",
+      "description": "Allineamento sui requisiti",
+      "status": "done",
+      "priority": "medium",
+      "dueDate": "2026-12-02",
+      "createdAt": "2026-11-21"
+    },
+    {
+      "id": 23,
+      "userId": 4,
+      "title": "Progettare nuovo logo",
+      "description": "Tre proposte per il rebranding",
+      "status": "todo",
+      "priority": "high",
+      "dueDate": "2026-12-19",
+      "createdAt": "2026-12-01"
+    },
+    {
+      "id": 24,
+      "userId": 4,
+      "title": "Scegliere palette colori",
+      "description": "Palette principale e secondaria",
+      "status": "todo",
+      "priority": "low",
+      "dueDate": "2026-12-14",
+      "createdAt": "2026-12-02"
+    },
+    {
+      "id": 25,
+      "userId": 4,
+      "title": "Mockup pagina prezzi",
+      "description": "Versione desktop e mobile",
+      "status": "doing",
+      "priority": "high",
+      "dueDate": "2026-12-12",
+      "createdAt": "2026-11-29"
+    },
+    {
+      "id": 26,
+      "userId": 4,
+      "title": "Test usabilità app",
+      "description": "Sessioni con cinque utenti",
+      "status": "doing",
+      "priority": "medium",
+      "dueDate": "2026-12-18",
+      "createdAt": "2026-11-30"
+    },
+    {
+      "id": 27,
+      "userId": 4,
+      "title": "Moodboard campagna",
+      "description": "Riferimenti visivi per la campagna invernale",
+      "status": "done",
+      "priority": "low",
+      "dueDate": "2026-12-03",
+      "createdAt": "2026-11-19"
+    },
+    {
+      "id": 28,
+      "userId": 4,
+      "title": "Consegna icone",
+      "description": "Set di icone in formato SVG",
+      "status": "done",
+      "priority": "medium",
+      "dueDate": "2026-12-05",
+      "createdAt": "2026-11-20"
+    },
+    {
+      "id": 29,
+      "userId": 4,
+      "title": "Revisione brand guidelines",
+      "description": "Aggiornare il documento di stile",
+      "status": "done",
+      "priority": "low",
+      "dueDate": "2026-12-01",
+      "createdAt": "2026-11-15"
+    },
+    {
+      "id": 30,
+      "userId": 5,
+      "title": "Preparare report vendite",
+      "description": "Report del quarto trimestre",
+      "status": "todo",
+      "priority": "high",
+      "dueDate": "2026-12-15",
+      "createdAt": "2026-12-01"
+    },
+    {
+      "id": 31,
+      "userId": 5,
+      "title": "Chiamare nuovi fornitori",
+      "description": "Richiedere offerte per il materiale",
+      "status": "todo",
+      "priority": "medium",
+      "dueDate": "2026-12-17",
+      "createdAt": "2026-12-02"
+    },
+    {
+      "id": 32,
+      "userId": 5,
+      "title": "Aggiornare listino prezzi",
+      "description": "Nuovi prezzi dal primo gennaio",
+      "status": "todo",
+      "priority": "medium",
+      "dueDate": "2026-12-20",
+      "createdAt": "2026-12-03"
+    },
+    {
+      "id": 33,
+      "userId": 5,
+      "title": "Archiviare ordini 2026",
+      "description": "Archivio digitale degli ordini dell'anno",
+      "status": "todo",
+      "priority": "low",
+      "dueDate": "2026-12-30",
+      "createdAt": "2026-12-04"
+    },
+    {
+      "id": 34,
+      "userId": 5,
+      "title": "Pianificare viaggio a Milano",
+      "description": "Incontro con il distributore",
+      "status": "doing",
+      "priority": "high",
+      "dueDate": "2026-12-11",
+      "createdAt": "2026-11-28"
+    },
+    {
+      "id": 35,
+      "userId": 5,
+      "title": "Inviare preventivo",
+      "description": "Preventivo per il cliente di Torino",
+      "status": "done",
+      "priority": "medium",
+      "dueDate": "2026-12-04",
+      "createdAt": "2026-11-23"
+    },
+    {
+      "id": 37,
+      "userId": 1,
+      "title": "Check nuovi users",
+      "description": "Controllare che tutti abbiano la stessa knowledge base e la sappiano mettere in pratica",
+      "status": "todo",
+      "priority": "low",
+      "dueDate": "2026-12-31",
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": 38,
+      "userId": 1,
+      "title": "Aggiungere funzionalità admin board",
+      "description": "Aggiungere la creazione/modifica/rimozione di utenti",
+      "status": "doing",
+      "priority": "high",
+      "dueDate": "2026-12-10",
+      "createdAt": "2026-12-09"
+    },
+    {
+      "id": 39,
+      "userId": 1,
+      "title": "Creare progetto Kanban",
+      "description": "Impostare e scrivere il progetto per l'esame",
+      "status": "done",
+      "priority": "high",
+      "dueDate": "2026-12-10",
+      "createdAt": "2026-12-09"
+    }
+  ]
+}
